@@ -7,6 +7,12 @@
 
 프로젝트 저장소: https://github.com/star0905/ultra-raiders
 
+## 포켓몬 설계실
+
+[포켓몬 설정·능력치 관리 사이트](https://ultra-raiders-dex.crispgibbon.chatgpt.site)
+
+이후 포켓몬 정보 추가·수정은 사이트의 최신 온라인 기록을 먼저 확인한다. 사이트와 GitHub는 자동 동기화되지 않는다. [관리 및 연결 안내](docs/design-archive.md)를 참고한다.
+
 ## 자료 위치
 - docs/decisions.md: 제작 기반과 변경 기록 원칙
 - docs/game-plan.md: 탐사 구조와 조난 튜토리얼
