@@ -13,6 +13,12 @@
 
 이후 포켓몬 정보 추가·수정은 사이트의 최신 온라인 기록을 먼저 확인한다. 사이트와 GitHub는 자동 동기화되지 않는다. [관리 및 연결 안내](docs/design-archive.md)를 참고한다.
 
+## 인물 기록실
+
+[등장인물·소지 포켓몬 관리 사이트](https://ultra-raiders-cast.crispgibbon.chatgpt.site)
+
+인물별 프로필·관계·파티와 합류 시점을 관리한다. 이후 인물 관련 정보 추가·수정은 사이트의 최신 온라인 기록을 먼저 확인한다. [인물 기록실 관리 안내](docs/character-archive.md).
+
 ## 자료 위치
 - docs/decisions.md: 제작 기반과 변경 기록 원칙
 - docs/game-plan.md: 탐사 구조와 조난 튜토리얼
