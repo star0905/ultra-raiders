@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-04",
+  "status": "user_selected_species_families",
+  "areas": [
+    {
+      "id": "bug",
+      "name": "벌레 차원",
+      "families": [
+        "모아머 계열",
+        "투구뿌논 계열"
+      ],
+      "custom_species": [
+        "코쿨루",
+        "코쿠러스"
+      ],
+      "notes": "자작 종의 세부 출현 위치는 미정"
+    },
+    {
+      "id": "grass",
+      "name": "풀 차원",
+      "families": [
+        "라란티스 계열",
+        "대로트 계열",
+        "펌킨인 계열"
+      ]
+    },
+    {
+      "id": "guzzlord",
+      "name": "악식킹 차원",
+      "theme": "독 위주",
+      "families": [
+        "질뻐기 계열",
+        "또도까스 계열"
+      ]
+    },
+    {
+      "id": "megalopolis",
+      "name": "메가로폴리스",
+      "theme": "강철 위주",
+      "families": [
+        "아고용 계열",
+        "메타그로스 계열"
+      ]
+    },
+    {
+      "id": "deep_sea",
+      "name": "울트라 딥시",
+      "families": [
+        "아쿠스타 계열"
+      ],
+      "special": [
+        {
+          "name": "테라파고스",
+          "wild": true,
+          "stellar_form_allowed": false,
+          "restriction_after_capture": "undecided"
+        }
+      ]
+    }
+  ],
+  "levels": null,
+  "encounter_rates": null,
+  "implementation_status": "not_implemented"
+}

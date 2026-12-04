@@ -1,0 +1,30 @@
+{
+  "title": "포켓몬 LEGENDS 울트라 레이더즈",
+  "title_status": "working_title",
+  "recorded_on": "2026-12-04",
+  "engine": {
+    "name": "RPG Maker XP",
+    "decision": "confirmed",
+    "purchase_status": "planned"
+  },
+  "framework": {
+    "name": "Pokémon Essentials",
+    "repository": "https://github.com/Maruno17/pokemon-essentials",
+    "selected_version": null,
+    "observed_master_readme_base": "v22",
+    "readme_blob_sha": "01f6dcaec0213cccad94497c81f9eeaac60cfdd9",
+    "complete_distribution_required": true
+  },
+  "project_repository": "https://github.com/star0905/ultra-raiders",
+  "data_format": "planning_only_not_PBS",
+  "stat_order": [
+    "HP",
+    "Attack",
+    "Defense",
+    "Special Attack",
+    "Special Defense",
+    "Speed"
+  ],
+  "stat_proposals_finalized": false,
+  "updated_on": "2026-12-05"
+}
