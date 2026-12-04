@@ -19,6 +19,12 @@
 
 인물별 프로필·관계·파티와 합류 시점을 관리한다. 이후 인물 관련 정보 추가·수정은 사이트의 최신 온라인 기록을 먼저 확인한다. [인물 기록실 관리 안내](docs/character-archive.md).
 
+## 전체 스토리 라인
+
+[전체 줄거리·장·장면 관리 공간](https://ultra-raiders-cast.crispgibbon.chatgpt.site/story)
+
+인물 기록실의 스토리 라인 메뉴에서 전체 개요, 차원별 장과 장면, 인물 연결, 이동 계기를 기록한다. 이후 스토리 수정은 이 공간의 최신 온라인 기록을 먼저 확인한다. [스토리 관리 안내](docs/storyline-workspace.md).
+
 ## 자료 위치
 - docs/decisions.md: 제작 기반과 변경 기록 원칙
 - docs/game-plan.md: 탐사 구조와 조난 튜토리얼
